@@ -1,0 +1,13 @@
+streamlit
+langchain_community 
+tiktoken 
+langchain-openai 
+langchainhub 
+chromadb 
+langchain
+PyPDF2
+bs4
+faiss-cpu
+tavily-python
+gradio_client
+psycopg2
