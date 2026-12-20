@@ -215,7 +215,7 @@ In the Settings tab, you can:
 
 ## Team
 
-ChartWise was built as a team project at the KAUST AI Summer School (2024), where it placed third among more than 50 projects. The team: Sameer, Abdullah, Omar and Omar.
+ChartWise was built as a team project at the KAUST AI Summer School (2024), where it placed third among more than 50 projects. The team: Sameer, Abdullah, Omar H. and Omar B.
 
 This repository is a public copy of the team's original repository, shared with the team's agreement.
 
